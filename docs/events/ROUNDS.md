@@ -107,6 +107,19 @@ Claim at https://pact-community.org/token — select **quest-5** in the round dr
 
 Claim at https://pact-community.org/token — select **quest-6** in the round dropdown.
 
+## Round 7 — `quest-7`
+
+| Field | Value |
+|---|---|
+| Round id | `quest-7` |
+| Theme | Pact keysets — how many keys must sign |
+| Question | *A Pact keyset lists public keys and a predicate that says how many of them must sign. Which built-in predicate is satisfied as soon as at least two of the keyset's keys have signed, however many keys the keyset holds? (lowercase, hyphenated, exactly as you would write it in Pact — the name only, no parentheses)* |
+| Where to learn | https://kda-chain.org/docs/smart-contracts/guards — guards and keysets · https://kda-chain.org/docs/pact-5/keysets — the keyset builtins |
+| Amount / budget | 100 PCO per claim, one claim per account, budget 2,500 PCO |
+| Window | opens 2026-10-25 14:00 UTC · closes 2026-11-06 12:00 UTC |
+
+Claim at https://pact-community.org/token — select **quest-7** in the round dropdown.
+
 ## Governance reading-quests — `gov-YYYY-MM` (monthly)
 
 One per Governance Round. The code is a short phrase **embedded inside the proposal body
